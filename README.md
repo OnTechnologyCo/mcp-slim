@@ -63,3 +63,9 @@ Instant ZIP download (pre-built binary + full Rust Cargo source + lifetime updat
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+## Glama MCP Server Listing
+
+[![mcp-slim MCP server](https://glama.ai/mcp/servers/@OnTechnologyCo/mcp-slim/badge)](https://glama.ai/mcp/servers/@OnTechnologyCo/mcp-slim)
+
+Browse tools, check quality score, and inspect this server online via [Glama MCP Server Directory](https://glama.ai/mcp/servers/@OnTechnologyCo/mcp-slim) and [MCP Inspector](https://glama.ai/mcp/inspector).
