@@ -58,6 +58,8 @@ mcp-slim audit --config .mcp.json --probe --json
 Instant ZIP download (pre-built binary + full Rust Cargo source + lifetime updates, 0% crypto fee):
 👉 **https://ontech.bytesell.app/products/mcp-slim-pro**
 
+> **🇰🇷 한국(국내) 구매자 직거래 안내:** 한국 내 개인·기업 구매자는 해외 결제(ByteSell)를 이용하지 않고 **`ontech@ontechdev.com`**으로 메일 문의해 주시면 **원화(KRW) 직접 결제·금액 처리 및 오프라인 라이선스 발급**이 가능합니다.
+
 ---
 
 ## License
