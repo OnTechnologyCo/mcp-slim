@@ -1,6 +1,6 @@
 [package]
 name = "mcp-slim"
-version = "1.0.0"
+version = "1.1.0"
 edition = "2021"
 description = "Blazing-fast Rust CLI to audit MCP server token bloat, startup latency & plaintext secrets across Claude Code, Cursor, Windsurf, VS Code & Claude Desktop."
 license = "MIT"

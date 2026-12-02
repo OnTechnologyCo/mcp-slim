@@ -1,3 +1,5 @@
+mod mcp_server;
+
 use mcp_slim::{audit_config, discover_config_paths, format_report, VERSION};
 use std::env;
 use std::path::PathBuf;
@@ -9,8 +11,13 @@ fn print_help() {
          \n\
          USAGE:\n\
            mcp-slim audit [OPTIONS]\n\
+           mcp-slim serve\n\
          \n\
-         OPTIONS:\n\
+         SUBCOMMANDS:\n\
+           audit              Audit local MCP configs for token bloat, latency & plaintext secrets\n\
+           serve              Run as a stdio MCP JSON-RPC 2.0 server (tools: audit_mcp_config, discover_mcp_configs, estimate_schema_tokens)\n\
+         \n\
+         AUDIT OPTIONS:\n\
            --config <PATH>    Audit a specific MCP JSON config file\n\
            --probe            Spawn stdio MCP servers and measure exact tool-schema token bloat\n\
            --timeout <SECS>   Per-server probe timeout in seconds (default: 8.0)\n\
@@ -29,6 +36,15 @@ fn main() -> ExitCode {
     if args[0] == "-V" || args[0] == "--version" {
         println!("mcp-slim {VERSION}");
         return ExitCode::SUCCESS;
+    }
+    if args[0] == "serve" {
+        return match mcp_server::run_stdio_server() {
+            Ok(()) => ExitCode::SUCCESS,
+            Err(e) => {
+                eprintln!("MCP server error: {e}");
+                ExitCode::from(1)
+            }
+        };
     }
     if args[0] != "audit" {
         eprintln!("Unknown subcommand '{}'. Run `mcp-slim --help`.", args[0]);

@@ -64,8 +64,23 @@ Instant ZIP download (pre-built binary + full Rust Cargo source + lifetime updat
 
 MIT — see [LICENSE](LICENSE).
 
+## MCP Server Mode (`mcp-slim serve`) & Docker
+
+Run `mcp-slim` directly as a standard stdio MCP server exposing 3 tools (`audit_mcp_config`, `discover_mcp_configs`, `estimate_schema_tokens`):
+
+```bash
+mcp-slim serve
+```
+
+Or via Docker:
+
+```bash
+docker build -t mcp-slim .
+docker run -i --rm mcp-slim
+```
+
 ## Glama MCP Server Listing
 
-[![mcp-slim MCP server](https://glama.ai/mcp/servers/@OnTechnologyCo/mcp-slim/badge)](https://glama.ai/mcp/servers/@OnTechnologyCo/mcp-slim)
+[![OnTechnologyCo/mcp-slim MCP server](https://glama.ai/mcp/servers/OnTechnologyCo/mcp-slim/badges/score.svg)](https://glama.ai/mcp/servers/OnTechnologyCo/mcp-slim)
 
-Browse tools, check quality score, and inspect this server online via [Glama MCP Server Directory](https://glama.ai/mcp/servers/@OnTechnologyCo/mcp-slim) and [MCP Inspector](https://glama.ai/mcp/inspector).
+Browse tools, check quality score, and inspect this server online via [Glama MCP Server Directory](https://glama.ai/mcp/servers/OnTechnologyCo/mcp-slim) and [MCP Inspector](https://glama.ai/mcp/inspector).
